@@ -1,0 +1,13 @@
+# 個人資料：API Key、專案、字型、輸出檔
+data/
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 其他
+.claude/
+*.log
+Thumbs.db
