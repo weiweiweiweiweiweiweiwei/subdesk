@@ -5,10 +5,17 @@
 ## 啟動
 
 1. 安裝 [Python 3.10 以上](https://www.python.org/downloads/)（安裝時勾選 **Add python.exe to PATH**）。
-2. 點兩下 `start.bat`。第一次會自動安裝套件，之後會自動開啟瀏覽器 `http://127.0.0.1:8765`。
-3. 右上角「設定」貼上 **ElevenLabs API Key**（elevenlabs.io → Developers → API Keys，需要 Speech to Text 權限）。
+2. 第一次點兩下 `start.bat`：自動安裝套件並開啟瀏覽器 `http://127.0.0.1:8765`。
+3. 點兩下 `make-shortcut.bat` 在桌面建立「SubDesk」捷徑。之後都從捷徑開：**不會出現黑色終端機視窗**，程式在背景執行；已經開著的話只會打開網頁。
+4. 右上角「設定」貼上 **ElevenLabs API Key**（elevenlabs.io → Developers → API Keys，需要 Speech to Text 權限）。
+
+要完全關掉背景程式：「設定」最下面的「關閉 SubDesk」。背景執行的訊息記錄在 `data/server.log`。
 
 沒有 Key 也可以先按首頁的「先開個示範專案試介面」。
+
+### 換電腦
+
+從 GitHub 下載（或 `git clone`）後照上面步驟做一次即可。`data/`（Key、專案、字型）不會上傳到 GitHub，要搬專案就把整個 `data` 資料夾複製過去。
 
 ### 翻譯、時間戳（選用，預設用 Google Gemini）
 

@@ -2126,7 +2126,7 @@ function setupLayout() {
   // 舊專案沒有縮圖：連結影片、播放一下之後，從畫面截一張
   video.addEventListener('timeupdate', () => {
     const p = S.p;
-    if (!p || p._thumbChecked || !S.localFile || video.currentTime < 0.8 || !video.videoWidth) return;
+    if (!p || p._thumbChecked || !video.src || video.currentTime < 0.8 || !video.videoWidth) return;
     p._thumbChecked = true;
     fetch(`/api/projects/${p.id}/thumb`).then((r) => {
       if (r.ok) return;
