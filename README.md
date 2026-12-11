@@ -2,6 +2,16 @@
 
 在自己電腦上跑的字幕工具：影片丟進去 → ElevenLabs Scribe 逐字辨識（每個中文字都有自己的時間）→ 自動斷句 → 在網頁上邊看畫面邊改 → 匯出 SRT / VTT / ASS / 逐字稿，或直接燒錄成 MP4。
 
+> **自備 API Key**：這個工具不提供任何 Key，也不會收費。每個人都要用自己的帳號申請 Key，貼到右上角「設定」：
+>
+> | 用途 | 服務 | 申請 | 必要嗎 |
+> |---|---|---|---|
+> | 語音辨識 | ElevenLabs | elevenlabs.io → Developers → API Keys（以 `sk_` 開頭，需開啟 Speech to Text） | 必要 |
+> | 翻譯、時間戳 | Google Gemini | [aistudio.google.com](https://aistudio.google.com/) → Get API key | 選用 |
+> | 翻譯、時間戳（替代） | Anthropic Claude | Claude Console，或執行 `ant auth login` | 選用 |
+>
+> Key 只存在你自己電腦的 `data/config.json`，程式只在本機 `127.0.0.1` 執行，影片不會上傳，只有聲音會送到 ElevenLabs 辨識。費用由各服務直接向你的帳號收取。
+
 ## 啟動
 
 1. 安裝 [Python 3.10 以上](https://www.python.org/downloads/)（安裝時勾選 **Add python.exe to PATH**）。
